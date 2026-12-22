@@ -2,7 +2,7 @@
                                                
 <h3 align="center">TMU CS Graduate</h3>
 
-- 🔭 I’m currently working on **learning more about Rattle**
+- 🔭 I’m currently working on **developing my own Telepharmacy App**
 
 - 👯 I’m looking to collaborate on **App Development projects**
 
